@@ -35,9 +35,10 @@ Load the folder of an example to try it.
 | [npm Package](examples/npm-package/src/main.ts) | A prompt, an HTTP request and a page |
 | [TypeScript Check](examples/typescript-check/src/main.ts) | Saving, running a program that `quack.json` names and listing its errors in the Problems panel |
 | [Build](examples/build/src/main.ts) | The same with a command that the user types in, such as `make` or `./gradlew build` |
+| [Language Server](examples/language-server/quack.json) | Problems, hover and more for another language with `quack.json` alone, without code |
 | [Issues & Pull Requests](https://github.com/QuackEditor/quack-ext-issues) | In its own repository: accounts, Git and several services behind one interface |
 
-To start from an example, copy its `src` and `quack.json` to the top, and change `$schema` to `./.quack/manifest.schema.json`.
+To start from an example, copy its `quack.json` and `src`, if it has one, to the top, and change `$schema` to `./.quack/manifest.schema.json`.
 
 ## Publish
 
