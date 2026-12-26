@@ -2,8 +2,13 @@
   "$schema": "../../.quack/manifest.schema.json",
   "id": "example.go-mod",
   "name": "Go Module Files",
-  "version": "1.0.0",
-  "description": "Checks go.mod files with gopls, which you install yourself.",
+  "version": "1.0.1",
+  "description": "Check go.mod files with gopls. Install gopls separately.",
+  "author": "QuackEditor",
+  "license": "MIT",
+  "categories": ["Go", "Language servers"],
+  "icon": "assets/language-server.png",
+  "screenshots": ["assets/go-mod-trust.png"],
   "api": 1,
   "languageServers": {
     "gopls": {
