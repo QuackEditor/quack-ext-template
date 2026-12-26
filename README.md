@@ -46,7 +46,7 @@ To start from an example, copy its `quack.json`, `assets/` and any `src/` direct
 
 1. Replace the sample icon and screenshots in `assets/` with your own, or remove the optional fields and files. Paths are relative to the folder containing `quack.json`. Use PNG or JPEG files under 4 MiB each and up to six screenshots.
 2. Describe the extension and its permissions in your README. Run `quack-ext check .` and `quack-ext test .` before pushing the repository to GitHub.
-3. [Submit your repository URL](https://github.com/QuackEditor/extensions/issues/new?template=submit.yml) for review. Once a maintainer approves the [registry entry](https://github.com/QuackEditor/extensions), users can find it in **Settings → Extensions → Discover**.
+3. [Submit your repository URL](https://github.com/QuackEditor/extensions/issues/new?template=submit.yml) to [Quack Extensions](https://github.com/QuackEditor/extensions). Once the entry merges and the registry publishes it, users can find it in **Settings → Extensions → Discover**.
 4. For each release, raise `version` and tag the matching commit, for example `v1.0.0` for `1.0.0`. The registry checks for new tags daily.
 
 You can always share the Git URL directly. **Extensions: Install from Git** installs the latest commit of the default branch.
