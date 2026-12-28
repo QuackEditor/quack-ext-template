@@ -46,8 +46,10 @@ To start from an example, copy its `quack.json`, `assets/` and any `src/` direct
 
 1. Replace the sample icon and screenshots in `assets/` with your own, or remove the optional fields and files. Paths are relative to the folder containing `quack.json`. Use PNG or JPEG files under 4 MiB each and up to six screenshots.
 2. Describe the extension and its permissions in your README. Run `quack-ext check .` and `quack-ext test .` before pushing the repository to GitHub.
-3. [Submit your repository URL](https://github.com/QuackEditor/extensions/issues/new?template=submit.yml) to [Quack Extensions](https://github.com/QuackEditor/extensions). Once the entry merges and the registry publishes it, users can find it in **Settings → Extensions → Discover**.
-4. For each release, raise `version` and tag the matching commit, for example `v1.0.0` for `1.0.0`. The registry checks for new tags daily.
+3. Replace the `example.` publisher and set your starting `version` in `quack.json`. Push a commit like `feat: count words` to your default branch. The [Release workflow](.github/workflows/release.yml) checks and tests the extension before creating the first tag and GitHub release. Pull requests run checks only.
+4. [Submit your repository URL](https://github.com/QuackEditor/extensions/issues/new?template=submit.yml) to [Quack Extensions](https://github.com/QuackEditor/extensions). Once the entry merges and the registry publishes it, users can find it in **Settings → Extensions → Discover**.
+
+For updates, use `fix:` for a patch or `feat:` for a minor release. The workflow updates the tagged manifest automatically. See [automatic releases](https://github.com/QuackEditor/extensions/blob/main/docs/publishing.md#automatic-releases) for all commit prefixes and manual publishing.
 
 You can always share the Git URL directly. **Extensions: Install from Git** installs the latest commit of the default branch.
 
