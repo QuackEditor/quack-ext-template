@@ -49,6 +49,8 @@ To start from an example, copy its `quack.json`, `assets/` and any `src/` direct
 3. Replace the `example.` publisher and set your starting `version` in `quack.json`. Push a commit like `feat: count words` to your default branch. The [Release workflow](.github/workflows/release.yml) checks and tests the extension before creating the first tag and GitHub release. Pull requests run checks only.
 4. [Submit your repository URL](https://github.com/QuackEditor/extensions/issues/new?template=submit.yml) to [Quack Extensions](https://github.com/QuackEditor/extensions). Once the entry merges and the registry publishes it, users can find it in **Settings → Extensions → Discover**.
 
+Once your listing is approved, [the notification workflow](.github/workflows/notify.yml) uses GitHub’s signed workflow identity to request a registry refresh. You do not need to configure a token.
+
 For updates, use `fix:` for a patch or `feat:` for a minor release. The workflow updates the tagged manifest automatically. See [automatic releases](https://github.com/QuackEditor/extensions/blob/main/docs/publishing.md#automatic-releases) for all commit prefixes and manual publishing.
 
 You can always share the Git URL directly. **Extensions: Install from Git** installs the latest commit of the default branch.
